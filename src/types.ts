@@ -1339,6 +1339,10 @@ export interface R {
     key4: any,
     options?: { index: string },
   ): RSelection<T>;
+  getAll<T>(
+    table: RTable<T>,
+    ...params: Parameters<RTable<T>['getAll']>
+  ): RSelection<T>;
 
   between<T>(
     table: RTable<T>,
